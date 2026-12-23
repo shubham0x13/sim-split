@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "sim-split") (type "KiCad") (uri "${KIPRJMOD}/libs/sim-split.kicad_sym") (options "") (descr ""))
+)
